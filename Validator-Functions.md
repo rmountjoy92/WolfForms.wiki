@@ -6,6 +6,7 @@ Check if the field has a value with length greater than 1.
 > validator function: "required"
 
 > validator function value: (bool) Options: True, False
+
 Example:
 ```python
 {"<field name>": {"required": True}}
@@ -16,6 +17,7 @@ Check if the field is a given data type. **Note:** this validator function will 
 > validator function: "type"
 
 > validator function value: (str) Options: "str", "int", "float", "list", "dict", "bool"
+
 Example:
 ```python
 {"<field name>": {"type": "str"}}
@@ -26,6 +28,7 @@ Check if the field passes a regular expression.
 > validator function: "regex_search"
 
 > validator function value: (str) regular expression
+
 Example:
 ```python
 {"<field name>": {"regex_search": r"^[a-z0-9]+[\._]?[a-z0-9]+[@]\w+[.]\w{2,3}$"}}
@@ -36,6 +39,7 @@ Check if the field has at least n length.
 > validator function: "min_length"
 
 > validator function value: (int) min number of chars
+
 Example:
 ```python
 {"<field name>": {"min_length": 8}}
@@ -46,6 +50,7 @@ Check if the field has less than n length.
 > validator function: "max_length"
 
 > validator function value: (int) max number of chars
+
 Example:
 ```python
 {"<field name>": {"max_length": 8}}
@@ -56,6 +61,7 @@ Check if the field passes a boolean expression, the field's value can be accesse
 > validator function: "expression"
 
 > validator function value: (str) boolean expression
+
 Example:
 ```python
 {"<field name>": {"expression": "field_value in [1,2,3]"}}
