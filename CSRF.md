@@ -26,7 +26,7 @@ If you want to control the expiration duration of a token in your template, you 
 
 To change the expiration duration of your tokens for all forms, when you initialize WolfForms:
 ```python
-token = wolf_forms.generate_csrf(ttl=1)
+wolf_forms = WolfForms(app, csrf_ttl=1)
 ```
 this would set a ttl for all of your tokens for 1 second. The tokens would expire and validation would fail after 1 second of the token being generated.
 
