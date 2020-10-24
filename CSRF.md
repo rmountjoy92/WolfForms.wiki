@@ -1,4 +1,4 @@
-To prevent CSRF attacks, you can enable CSRF protection in your form validation. The `generate_csrf` method of the WolfForms class returns a CSRF token with a set expiration time. By default, CSRF tokens created by `generate_csrf` are valid for 10 minutes, this can changed for all forms when initializing WolfForms, or for each token created by `generate_csrf`.
+To prevent CSRF attacks, you can enable CSRF protection in your form validation. The `generate_csrf` method of the WolfForms class returns a CSRF token with a set expiration time. By default, CSRF tokens created by `generate_csrf` are valid for 10 minutes, this can be changed for all forms when initializing WolfForms, or for each token created by `generate_csrf`.
 
 ### Providing Tokens
 ---
