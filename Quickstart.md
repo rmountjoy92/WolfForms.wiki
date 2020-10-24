@@ -120,5 +120,5 @@ if __name__ == "__main__":
     app.run()
 ```
 
-See [Creating Forms] next for how to set up your forms.
+See [Creating Forms](https://github.com/rmountjoy92/WolfForms/wiki/Creating-Forms) next for how to set up your forms.
 
