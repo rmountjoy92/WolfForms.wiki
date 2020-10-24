@@ -120,3 +120,5 @@ if __name__ == "__main__":
     app.run()
 ```
 
+See [Creating Forms] next for how to set up your forms.
+
