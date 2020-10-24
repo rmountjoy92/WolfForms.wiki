@@ -12,7 +12,7 @@ Example:
 ```
 ---
 #### type
-Check if the field given data type. **Note:** this validator function will pretty much always fail unless you use `parse_form`. See [Form Parsing](https://github.com/rmountjoy92/WolfForms/wiki/Form-Parsing) for more details.
+Check if the field is a given data type. **Note:** this validator function will pretty much always fail unless you use `parse_form`. See [Form Parsing](https://github.com/rmountjoy92/WolfForms/wiki/Form-Parsing) for more details.
 > validator function: "type"
 
 > validator function value: (str) Options: "str", "int", "float", "list", "dict", "bool"
