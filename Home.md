@@ -1,8 +1,3 @@
-# WolfForms
-
-Stupid simple form validation for Flask and more.
----
-
 ## Installation
 ```bash
 pip install wolf-forms
