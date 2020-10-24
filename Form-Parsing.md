@@ -28,5 +28,10 @@ print(parsed_form['test_bool'])
 ```
 The output of the above would be:
 ```python
-
+'1'
+1
+1.0
+[1,2,3]
+{"hello": "world"}
+True
 ```
